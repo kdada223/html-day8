@@ -1,0 +1,81 @@
+* {
+	box-sizing: border-box;
+}
+.dropdown-toggle::after {
+	content: none;
+}
+.btn-outline-success {
+	border: black;
+	color: black;
+}
+.btn-outline-success:hover {
+	background-color: black;
+	color: white;
+}
+
+.dmax-wth {
+	display: flex;
+	justify-content: center;
+}
+
+.t1 {
+	display: inline-block;
+	font-size: 40px;
+	color: #000;
+	line-height: 1;
+	font-weight: 200;
+	font-family: 'Malgun Gothic', '맑은 고딕', 'Nanum Gothic', sans-serif;
+	margin: 0 7px;
+}
+.t2 {
+	display: inline-block;
+	margin-left: 10px;
+	font-family: 'Malgun Gothic', '맑은 고딕', 'Nanum Gothic', sans-serif;
+	font-size: 14px;
+	color: #888;
+	line-height: 1;
+	letter-spacing: -0.5px;
+}
+.card {
+	border: none;
+}
+a {
+	text-decoration: none;
+	color: black;
+}
+footer {
+	width: 100%;
+	margin: 40px auto 0;
+	padding: 60px 0 120px;
+	background-color: #f6f6f6;
+}
+.footer-bottom .company-info {
+	word-break: keep-all;
+	white-space: normal;
+	font-size: 14px;
+	flex-basis: 0;
+	flex-grow: 1;
+	min-width: 0;
+}
+
+.footer-bottom .logo img {
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+
+.footer-bottom .row {
+	gap: 2px;
+}
+
+@media (max-width: 768px) {
+	.footer-bottom .row {
+		flex-direction: column;
+		gap: 0;
+	}
+	.footer-bottom .logo,
+	.footer-bottom .company-info {
+		text-align: center;
+		margin-bottom: 10px;
+	}
+}
